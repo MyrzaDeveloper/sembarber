@@ -1,0 +1,323 @@
+#contact {
+  padding: 84px 0;
+  background: linear-gradient(180deg, #0b0c0f 0%, #111318 100%);
+
+  .contact {
+    &__top {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 34px;
+    }
+
+    &__title {
+      font-size: clamp(32px, 5vw, 54px);
+      line-height: 1.05;
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 12px;
+
+      span {
+        background: linear-gradient(135deg, #d4af37, #f1d277);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+    }
+
+    &__desc {
+      font-size: 17px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.62);
+    }
+
+    &__wrapper {
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    &__left,
+    &__right {
+      border-radius: 28px;
+      background: #14161b;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+    }
+
+    &__left,
+    &__right {
+      padding: 22px;
+    }
+
+    &__info {
+      margin-bottom: 18px;
+    }
+
+    &__row {
+      padding: 18px 0;
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 22px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      span {
+        font-size: 15px;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.54);
+      }
+
+      a,
+      p {
+        margin: 0;
+        font-size: 18px;
+        line-height: 1.5;
+        font-weight: 800;
+        color: #fff;
+        text-decoration: none;
+      }
+    }
+
+    &__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    &__btn {
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: 0.3s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        border-color: rgba(212, 175, 55, 0.24);
+      }
+
+      &--primary {
+        color: #111;
+        background: linear-gradient(135deg, #d4af37, #f1d277);
+        box-shadow: 0 12px 28px rgba(212, 175, 55, 0.16);
+        border: none;
+      }
+    }
+
+    &__note {
+      margin-bottom: 18px;
+      padding: 18px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 16px;
+      line-height: 1.6;
+
+      strong {
+        color: #fff;
+      }
+    }
+
+    &__map {
+      overflow: hidden;
+      border-radius: 22px;
+      height: 330px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      background: #0f1116;
+
+      iframe {
+        width: 100%;
+        height: 100%;
+        display: block;
+        border: 0;
+        filter: grayscale(0.12) contrast(1.02);
+      }
+    }
+
+    &__form-box {
+      h3 {
+        font-size: 24px;
+        font-weight: 900;
+        color: #fff;
+        margin-bottom: 10px;
+      }
+
+      p {
+        margin-bottom: 20px;
+        font-size: 16px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.62);
+      }
+    }
+
+    &__form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    &__field {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      label {
+        font-size: 15px;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.74);
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        border: none;
+        outline: none;
+        border-radius: 18px;
+        background: #1b1f26;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        color: #fff;
+        font-size: 15px;
+        transition: 0.3s ease;
+
+        &::placeholder {
+          color: rgba(255, 255, 255, 0.34);
+        }
+
+        &:focus {
+          border-color: rgba(212, 175, 55, 0.32);
+        }
+      }
+
+      input {
+        height: 56px;
+        padding: 0 18px;
+      }
+
+      textarea {
+        min-height: 120px;
+        resize: none;
+        padding: 18px;
+      }
+    }
+
+    &__submit {
+      width: 100%;
+      min-height: 58px;
+      border: none;
+      cursor: pointer;
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 900;
+      color: #111;
+      background: linear-gradient(135deg, #d4af37, #f1d277);
+      box-shadow: 0 14px 30px rgba(212, 175, 55, 0.18);
+      transition: 0.3s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+      }
+    }
+
+    &__policy {
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.42);
+    }
+  }
+}
+.contact__error {
+  color: #ff4d4f;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 1100px) {
+  #contact {
+    .contact {
+      &__wrapper {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  #contact {
+    padding: 64px 0;
+
+    .contact {
+      &__top {
+        margin-bottom: 26px;
+      }
+
+      &__desc {
+        font-size: 15px;
+      }
+
+      &__left,
+      &__right {
+        padding: 18px;
+        border-radius: 22px;
+      }
+
+      &__row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+
+        a,
+        p {
+          font-size: 16px;
+        }
+      }
+
+      &__actions {
+        flex-direction: column;
+      }
+
+      &__btn {
+        width: 100%;
+      }
+
+      &__map {
+        height: 280px;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  #contact {
+    .contact {
+      &__title {
+        font-size: clamp(28px, 9vw, 40px);
+      }
+
+      &__map {
+        height: 240px;
+      }
+
+      &__submit {
+        min-height: 54px;
+        font-size: 15px;
+      }
+    }
+  }
+}
