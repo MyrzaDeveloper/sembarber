@@ -17,7 +17,7 @@ const services: ServiceItem[] = [
   },
   {
     title: "Оформление бороды",
-    price: "400 сом",
+    price: "150 сом",
   },
   {
     title: "Обучение стрижке",

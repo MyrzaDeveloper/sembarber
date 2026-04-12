@@ -21,13 +21,11 @@ export const Contact = () => {
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    // ❗ Эгер толтурулбаса
     if (!name.trim() || !clientPhone.trim()) {
       setError("Заполните все поля");
       return;
     }
 
-    // ❗ Эгер толтурулса
     setError("");
 
     const text = `
@@ -72,7 +70,7 @@ export const Contact = () => {
 
                 <div className="contact__row">
                   <span>График</span>
-                  <p>Пн–Вс: 10:00–22:00</p>
+                  <p>Свободный график</p>
                 </div>
               </div>
 
